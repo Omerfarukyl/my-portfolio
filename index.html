@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Stage Sollicitatie</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <h2 class="logo">Portfolio</h2>
+                <div class="nav-links">
+                    <a href="#about" class="nav-link">Over Mij</a>
+                    <a href="#skills" class="nav-link">Vaardigheden</a>
+                    <a href="#projects" class="nav-link">Projecten</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Hallo, ik ben <span class="highlight">Omer Yildiz</span></h1>
+                <p class="hero-subtitle">MBO Software Developer Student op zoek naar een stage</p>
+                <p class="hero-description">Gedreven MBO Software Developer student met een sterke basis in PHP en JavaScript, SQL. Gespecialiseerd in het bouwen van functionele webapplicaties en maatwerksystemen. Ik combineer theoretische kennis met bewezen praktische ervaring uit winnende projecten.</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">Bekijk Mijn Werk</a>
+                    <a href="#contact" class="btn btn-secondary">Neem Contact Op</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <h2 class="section-title">Over Mij</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>Ik ben een gemotiveerde softwareontwikkeling student met een passie voor het creëren van moderne, gebruiksvriendelijke webapplicaties. Tijdens mijn opleiding heb ik ervaring opgedaan met verschillende technologieën en frameworks.</p>
+                        <p>Ik ben op zoek naar een stage waar ik kan leren van ervaren ontwikkelaars en mijn kennis kan toepassen in echte projecten. Ik werk graag in teamverband en ben altijd bereid om nieuwe technologieën te leren.</p>
+                        <div class="about-stats">
+                            <div class="stat-item">
+                                <div class="stat-number" data-target="20">20+</div>
+                                <div class="stat-label">Projecten</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number" data-target="2">0</div>
+                                <div class="stat-label">Stages</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number" data-target="100">0</div>
+                                <div class="stat-label">% Inzet</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section">
+            <div class="container">
+                <h2 class="section-title">Vaardigheden</h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h3 class="skill-category-title">Frontend</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">React</span>
+                            <span class="skill-tag">Vue.js</span>
+                            <span class="skill-tag">TypeScript</span>
+                            <span class="skill-tag">HTML5</span>
+                            <span class="skill-tag">CSS3</span>
+                            <span class="skill-tag">Tailwind CSS</span>
+                            <span class="skill-tag">JavaScript</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3 class="skill-category-title">Backend</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">PHP</span>
+                            <span class="skill-tag">Node.js</span>
+                            <span class="skill-tag">Express</span>
+                            <span class="skill-tag">RESTful API's</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3 class="skill-category-title">Database</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">SQL</span>
+                            <span class="skill-tag">MySQL</span>
+                            <span class="skill-tag">MongoDB</span>
+                            <span class="skill-tag">PostgreSQL</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3 class="skill-category-title">Design & Tools</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Web Design</span>
+                            <span class="skill-tag">Design Thinking</span>
+                            <span class="skill-tag">Wireframe Creation</span>
+                            <span class="skill-tag">Problem-Solving</span>
+                            <span class="skill-tag">Project Management</span>
+                            <span class="skill-tag">Git</span>
+                            <span class="skill-tag">GitHub</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section">
+            <div class="container">
+                <h2 class="section-title">Mijn Projecten</h2>
+                <div class="projects-grid" id="projectsGrid">
+                    <!-- Projecten worden hier dynamisch toegevoegd -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <h2 class="section-title">Contact</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <p class="contact-text">Interesse in een stage? Neem gerust contact met mij op!</p>
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <span class="contact-icon">📧</span>
+                                <span>Email: <a href="mailto:6027610@mborijnland.nl">6027610@mborijnland.nl</a></span>
+                            </div>
+                            <div class="contact-item">
+                                <span class="contact-icon">📱</span>
+                                <span>Telefoon: <a href="tel:+31640037401">+31 6 40 03 74 01</a></span>
+                            </div>
+                            <div class="contact-item">
+                                <span class="contact-icon">💼</span>
+                                <span>LinkedIn: <a href="https://www.linkedin.com/in/omer-y-757a311b9/" target="_blank">LinkedIn Profiel</a></span>
+                            </div>
+                            <div class="contact-item">
+                                <span class="contact-icon">📍</span>
+                                <span>Locatie: Gouda</span>
+                            </div>
+                        </div>
+                        <a href="cv.pdf" class="btn btn-primary cv-download" download>
+                            📄 Download CV
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Omer Yildiz. Alle rechten voorbehouden.</p>
+            <p class="footer-note">Gemaakt met ❤️ voor stage sollicitaties</p>
+        </div>
+    </footer>
+
+    <!-- Modal (Popup) -->
+    <div id="projectModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="modal-image-container">
+                <img id="modalImage" src="" alt="Project Afbeelding">
+            </div>
+            <div class="modal-body">
+                <h2 id="modalTitle"></h2>
+                <p id="modalDescription"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
